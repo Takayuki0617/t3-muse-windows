@@ -1,5 +1,7 @@
 # t3-muse Windows adapter
 
+[日本語](README.ja.md)
+
 Unofficial Windows adaptation for observing and answering T3 Code runtime
 requests from another machine, such as a Muse VM connected over SSH.
 

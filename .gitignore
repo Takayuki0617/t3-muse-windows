@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+
+# Local credentials, audit records, and polling state
+*.dpapi
+read-token.json
+operate-token.json
+answer-audit.jsonl
+state.json
+.state-*
